@@ -12,4 +12,4 @@ With our app, there will be additional options when sending your email including
 
 ![Email Form](https://i.stack.imgur.com/ekRt0.png)
 
-![Read Receipt](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.howtogeek.com%2Fwp-content%2Fuploads%2F2013%2F08%2F00_lead_image_return_receipt_message.png%3Fheight%3D200p%26trim%3D2%2C2%2C2%2C2&imgrefurl=https%3A%2F%2Fwww.howtogeek.com%2F171023%2Fhow-to-request-a-deliveryread-receipt-in-outlook-2013%2F&tbnid=oKS-nLnLZirA2M&vet=12ahUKEwiEgP7j3LPzAhWUjuAKHYpWBp8QMygBegUIARCwAQ..i&docid=Wbc5EKhsKQLgyM&w=1292&h=592&q=email%20read%20receipt&hl=en&ved=2ahUKEwiEgP7j3LPzAhWUjuAKHYpWBp8QMygBegUIARCwAQ)
+![Read Receipt](https://techcommunity.microsoft.com/legacyfs/online/media/themes/exchange/images/458256_ReadReceipts_02.jpg)
