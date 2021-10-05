@@ -3,9 +3,15 @@ Have you ever been urgently needing a response from your professor but had absol
 
 ![Canvas Message](https://i.ytimg.com/vi/PHsvpAZrWUM/maxresdefault.jpg)
 
-As a student I want know if my professor has seen or read  my email.
-So that I am not left in the dark , its transparent, anxiety and frustration reduced.
+# The Problem
+Canvas messages only allow the choice to select a course, recipient, and subject. While the subject bar gives you an opportunity to inform your instructor of the purpose behind your message, many people leave it blank. Another problem is not knowing whether or not your instructor has seen your message. This can be stressful when you would like an immediate response or the message is urgent.
+
+# The Solution
 
 
-As a professor I want standard messaging.
+As a student, I want to know if my professor has seen or read my email.
+So that I am not left in the dark, it's transparent, anxiety and frustration reduced.
+
+
+As a professor, I want standard messaging.
 So that I can keep track, be helpful, turn into value for others and not have to play detective.
