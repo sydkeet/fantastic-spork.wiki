@@ -1,7 +1,7 @@
-#Description
+# Description
 Have you ever been urgently needing a response from your professor but had absolutely no clue if they've even seen it? Our product is designed to give immediate feedback to students as soon as the professor has seen your message. It also includes buttons to select the type of message you plan on sending. Ex: Urgent, Homework Help, Attendance, etc.
 
-![Canvas Message](file:///C:/Users/twashington3/Desktop/IMG_6441.PNG)
+![Canvas Message](https://drive.google.com/file/d/1jXjA2hY-xwVsKTCO4fakZc8I9Q03-G6s/view?usp=sharing)
 
 As a student I want know if my professor has seen or read  my email.
 So that I am not left in the dark , its transparent, anxiety and frustration reduced.
