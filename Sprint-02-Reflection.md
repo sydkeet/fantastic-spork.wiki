@@ -1,4 +1,5 @@
 ## Product
+Accomplishments: <a href = "https://github.com/sydkeet/fantastic-spork/projects/1#card-71635672><p> Issue #39</p></a>
 So far with our project we have gotten it to send an email. Before our final 
 presentation, we plan to have the "read receipts" functioning for both student and professors. We did encounter a bug problem with our Heroku. We first thought that this was because of the:
  TLS: { 
@@ -9,6 +10,7 @@ We do need to somehow get it to where the emails will save. We will resolve this
 
 ## Resolve
 We have done significantly better about communicating this round, but can still use improvement. 
+Communicate when another is resolving a piece of code to avoid messing up the GitHub ex. =====Head=====
 
 ## Team
 Everyone in our group has been greatly involved and we pick up where the other lacks. I (Sydney) need to pay more attention to the code, as I am not necessarily lost, but Jerry and Trey definitely know more about it than I do. I have really been more so attending to our Github and submitting assignments. Jerry and Trey have done great at implementing code!
