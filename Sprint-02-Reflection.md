@@ -1,5 +1,4 @@
 ## Product
-Accomplishments: <a href = "https://github.com/sydkeet/fantastic-spork/projects/1#card-71635672><p> Issue #39</p></a>
 So far with our project we have gotten it to send an email. Before our final 
 presentation, we plan to have the "read receipts" functioning for both student and professors. We did encounter a bug problem with our Heroku. We first thought that this was because of the:
  TLS: { 
