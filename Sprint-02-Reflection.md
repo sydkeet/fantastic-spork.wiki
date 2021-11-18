@@ -1,0 +1,17 @@
+## Product
+So far with our project we have gotten it to send an email. Before our final 
+presentation, we plan to have the "read receipts" functioning for both student and professors. We did encounter a bug problem with our Heroku. We first thought that this was because of the:
+ TLS: { 
+RejectUnauthorized: false } in our code that we had to run it on LocalHost. We ended up resolving the problem by first downloading the Heroku CLI. This showed us where exactly we needed to fix the code. We then found that we needed to fix the script & start in the package.json file to include node at the beginning. After we fixed that, it ran smoothly on Heroku. We would say our project is about 75% complete. 
+
+## Process
+We do need to somehow get it to where the emails will save. We will resolve this once we include the dummy database into the code.
+
+## Resolve
+We have done significantly better about communicating this round, but can still use improvement. 
+
+## Team
+Everyone in our group has been greatly involved and we pick up where the other lacks. I (Sydney) need to pay more attention to the code, as I am not necessarily lost, but Jerry and Trey definitely know more about it than I do. I have really been more so attending to our Github and submitting assignments. Jerry and Trey have done great at implementing code!
+
+
+ 
